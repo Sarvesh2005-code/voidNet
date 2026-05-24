@@ -1,0 +1,15 @@
+[package]
+name = "voidnet-client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+voidnet-core = { path = "../voidnet-core" }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+tun = { workspace = true }
+socket2 = { workspace = true }
+clap = { workspace = true }
+rand = { workspace = true }

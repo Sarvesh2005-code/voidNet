@@ -1,0 +1,20 @@
+[workspace]
+
+members = [
+    "voidnet-core",
+    "voidnet-client",
+    "voidnet-server"
+]
+
+[workspace.dependencies]
+tokio = { version = "1.36", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+anyhow = "1.0"
+chacha20poly1305 = "0.10"
+tun = { version = "0.6", features = ["async"] }
+socket2 = { version = "0.5", features = ["all"] }
+clap = { version = "4.5", features = ["derive"] }
+rand = "0.8"
+bincode = "1.3"
+serde = { version = "1.0", features = ["derive"] }
